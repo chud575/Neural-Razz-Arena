@@ -39,7 +39,7 @@ def run(coin, dirs=(1,), stop=True, l1=L1, l2=L2, stopx=STOPX):
                 e = su["e"][k]
                 gross = (e - p) / abs(e) * 100
                 fee = MAKER + (MAKER if win else TAKER) + td * FUND * (i - su["t"][k]) / 8
-                out.append(dict(coin=coin, time=t[i], leg=su["d"], entry=k + 1, win=int(win), pct=gross - fee, R=(gross - fee) / ((su["stp"] - e) / abs(e) * 100), hours=i - su["t"][k], leg_pct=su["pct"]))
+                out.append(dict(coin=coin, time=t[i], leg=su["d"], entry=k + 1, win=int(win), pct=gross - fee, R=(gross - fee) / ((su["stp"] - e) / abs(e) * 100), hours=i - su["t"][k], leg_pct=su["pct"], sd=(su["stp"] - e) / abs(e), td=(e - su["tgt"]) / abs(e)))
                 su["open"][k] = False
             if stop and any(su["open"]) and hi >= su["stp"]:
                 p = max(op, su["stp"])
