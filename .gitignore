@@ -57,3 +57,4 @@ python/results/first_move_trade.csv
 python/results/first_move_grid.csv
 python/results/leg_breakout_grid.csv
 python/results/daily_flip_trades.csv
+python/results/kc_squeeze_trades.csv
