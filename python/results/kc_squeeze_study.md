@@ -3,6 +3,108 @@
 Keltner Channel EMA(20) ± 2 × ATR(10). Entry at the close of the first candle that closes outside the channel and the box after N+ candles entirely inside. R after Bybit VIP 3 fees.
 
 
+## BTC 1M (2024-12-01 → 2026-12-05)
+
+| Quiet candles | Exit | Trades | Win | Distances predict | Median risk | Fees as share of risk | Avg R | Avg % | t | In-sample R | Out-of-sample R (trades) | Longs R | Shorts R | Median candles held |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 5+ | A | 22598 | 33% | 33% | 0.13% | 54% | -0.66R | -0.068% | -61.6 | -0.62R | -0.74R (7332) | -0.69R | -0.63R | 15 |
+| 5+ | B | 21099 | 65% | 68% | 0.21% | 34% | -0.38R | -0.064% | -64.9 | -0.35R | -0.45R (6749) | -0.39R | -0.36R | 10 |
+| 5+ | C | 22599 | 19% | – | 0.13% | 54% | -0.73R | -0.075% | -67.0 | -0.68R | -0.82R (7333) | -0.74R | -0.71R | 11 |
+| 10+ | A | 13611 | 33% | 33% | 0.14% | 49% | -0.58R | -0.069% | -43.2 | -0.55R | -0.65R (4240) | -0.62R | -0.55R | 17 |
+| 10+ | B | 13174 | 63% | 65% | 0.24% | 30% | -0.33R | -0.066% | -44.7 | -0.30R | -0.40R (4064) | -0.35R | -0.32R | 14 |
+| 10+ | C | 13612 | 19% | – | 0.14% | 49% | -0.64R | -0.075% | -49.7 | -0.60R | -0.71R (4241) | -0.64R | -0.63R | 12 |
+| 20+ | A | 4757 | 33% | 33% | 0.17% | 42% | -0.46R | -0.065% | -20.5 | -0.45R | -0.48R (1403) | -0.51R | -0.41R | 20 |
+| 20+ | B | 4696 | 62% | 63% | 0.28% | 25% | -0.26R | -0.066% | -20.6 | -0.24R | -0.29R (1376) | -0.28R | -0.24R | 19 |
+| 20+ | C | 4758 | 21% | – | 0.17% | 42% | -0.50R | -0.072% | -25.9 | -0.48R | -0.56R (1404) | -0.49R | -0.51R | 12 |
+| 30+ | A | 1608 | 31% | 33% | 0.19% | 37% | -0.48R | -0.081% | -12.7 | -0.46R | -0.54R (438) | -0.52R | -0.44R | 22 |
+| 30+ | B | 1597 | 60% | 61% | 0.33% | 21% | -0.23R | -0.062% | -10.6 | -0.21R | -0.28R (433) | -0.25R | -0.21R | 25 |
+| 30+ | C | 1608 | 21% | – | 0.19% | 37% | -0.48R | -0.079% | -15.7 | -0.46R | -0.54R (438) | -0.49R | -0.47R | 12 |
+| 40+ | A | 545 | 30% | 33% | 0.21% | 33% | -0.49R | -0.091% | -7.0 | -0.43R | -0.67R (140) | -0.51R | -0.47R | 23 |
+| 40+ | B | 541 | 59% | 60% | 0.37% | 19% | -0.21R | -0.065% | -5.6 | -0.16R | -0.36R (138) | -0.20R | -0.22R | 29 |
+| 40+ | C | 545 | 20% | – | 0.21% | 33% | -0.47R | -0.088% | -8.5 | -0.44R | -0.58R (140) | -0.46R | -0.48R | 11 |
+
+Exit C from random candles (same direction and stop distance): -0.69R.
+
+Exit C, 10+ quiet candles, sliced:
+
+| Slice | Trades | Avg R | In-sample | Out-of-sample |
+|---|---|---|---|---|
+| Tight box (narrowest third, in ATRs) | 4538 | -0.70R | -0.67R | -0.76R |
+| Middle third | 4537 | -0.62R | -0.58R | -0.71R |
+| Wide box (widest third) | 4537 | -0.59R | -0.55R | -0.66R |
+| Breakout candle body ≥ 1.5 ATR | 6371 | -0.64R | -0.60R | -0.73R |
+| Breakout candle body < 1 ATR | 3747 | -0.68R | -0.66R | -0.74R |
+| Close less than 25% of the box beyond its edge | 6356 | -0.66R | -0.64R | -0.71R |
+| Close more than 50% of the box beyond its edge | 2528 | -0.64R | -0.61R | -0.69R |
+
+## ETH 1M (2024-12-01 → 2026-12-04)
+
+| Quiet candles | Exit | Trades | Win | Distances predict | Median risk | Fees as share of risk | Avg R | Avg % | t | In-sample R | Out-of-sample R (trades) | Longs R | Shorts R | Median candles held |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 5+ | A | 20730 | 34% | 33% | 0.20% | 35% | -0.40R | -0.061% | -37.7 | -0.31R | -0.56R (7167) | -0.40R | -0.39R | 15 |
+| 5+ | B | 19378 | 66% | 68% | 0.32% | 22% | -0.25R | -0.062% | -43.7 | -0.20R | -0.35R (6584) | -0.26R | -0.24R | 11 |
+| 5+ | C | 20730 | 22% | – | 0.20% | 35% | -0.44R | -0.068% | -39.1 | -0.36R | -0.59R (7167) | -0.44R | -0.44R | 12 |
+| 10+ | A | 13176 | 34% | 33% | 0.22% | 32% | -0.34R | -0.057% | -25.6 | -0.27R | -0.48R (4313) | -0.35R | -0.33R | 18 |
+| 10+ | B | 12748 | 64% | 65% | 0.36% | 20% | -0.22R | -0.061% | -29.9 | -0.17R | -0.32R (4143) | -0.23R | -0.21R | 14 |
+| 10+ | C | 13176 | 23% | – | 0.22% | 32% | -0.39R | -0.066% | -30.7 | -0.33R | -0.50R (4313) | -0.38R | -0.39R | 12 |
+| 20+ | A | 5043 | 35% | 33% | 0.25% | 28% | -0.27R | -0.052% | -12.6 | -0.20R | -0.41R (1494) | -0.27R | -0.26R | 20 |
+| 20+ | B | 4961 | 62% | 63% | 0.41% | 17% | -0.18R | -0.061% | -14.8 | -0.14R | -0.27R (1461) | -0.18R | -0.17R | 19 |
+| 20+ | C | 5043 | 24% | – | 0.25% | 28% | -0.30R | -0.058% | -15.1 | -0.25R | -0.41R (1494) | -0.27R | -0.33R | 12 |
+| 30+ | A | 1773 | 35% | 33% | 0.27% | 26% | -0.21R | -0.053% | -6.0 | -0.17R | -0.31R (481) | -0.25R | -0.17R | 22 |
+| 30+ | B | 1754 | 61% | 61% | 0.46% | 15% | -0.16R | -0.070% | -7.7 | -0.15R | -0.16R (473) | -0.16R | -0.15R | 22 |
+| 30+ | C | 1773 | 25% | – | 0.27% | 26% | -0.26R | -0.062% | -8.7 | -0.24R | -0.34R (481) | -0.26R | -0.27R | 12 |
+| 40+ | A | 615 | 35% | 33% | 0.29% | 24% | -0.19R | -0.056% | -3.2 | -0.20R | -0.17R (152) | -0.19R | -0.19R | 23 |
+| 40+ | B | 610 | 60% | 60% | 0.51% | 14% | -0.13R | -0.059% | -3.7 | -0.14R | -0.10R (151) | -0.15R | -0.10R | 25 |
+| 40+ | C | 615 | 27% | – | 0.29% | 24% | -0.21R | -0.053% | -4.3 | -0.22R | -0.18R (152) | -0.18R | -0.25R | 12 |
+
+Exit C from random candles (same direction and stop distance): -0.44R.
+
+Exit C, 10+ quiet candles, sliced:
+
+| Slice | Trades | Avg R | In-sample | Out-of-sample |
+|---|---|---|---|---|
+| Tight box (narrowest third, in ATRs) | 4392 | -0.44R | -0.37R | -0.59R |
+| Middle third | 4392 | -0.37R | -0.32R | -0.49R |
+| Wide box (widest third) | 4392 | -0.34R | -0.30R | -0.43R |
+| Breakout candle body ≥ 1.5 ATR | 5951 | -0.32R | -0.28R | -0.41R |
+| Breakout candle body < 1 ATR | 3696 | -0.48R | -0.39R | -0.64R |
+| Close less than 25% of the box beyond its edge | 6132 | -0.41R | -0.34R | -0.55R |
+| Close more than 50% of the box beyond its edge | 2440 | -0.32R | -0.25R | -0.44R |
+
+## BTC 5M (2020-01-01 → 2026-12-04)
+
+| Quiet candles | Exit | Trades | Win | Distances predict | Median risk | Fees as share of risk | Avg R | Avg % | t | In-sample R | Out-of-sample R (trades) | Longs R | Shorts R | Median candles held |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 5+ | A | 10913 | 32% | 33% | 0.48% | 15% | -0.20R | -0.100% | -14.7 | -0.20R | -0.21R (3357) | -0.22R | -0.18R | 16 |
+| 5+ | B | 10062 | 67% | 68% | 0.75% | 9% | -0.12R | -0.077% | -16.7 | -0.11R | -0.16R (3125) | -0.13R | -0.12R | 11 |
+| 5+ | C | 10914 | 25% | – | 0.48% | 15% | -0.21R | -0.098% | -13.9 | -0.21R | -0.23R (3357) | -0.19R | -0.24R | 12 |
+| 10+ | A | 7631 | 32% | 33% | 0.51% | 14% | -0.18R | -0.105% | -11.2 | -0.17R | -0.21R (2294) | -0.19R | -0.17R | 19 |
+| 10+ | B | 7255 | 65% | 66% | 0.81% | 9% | -0.11R | -0.083% | -12.7 | -0.10R | -0.15R (2202) | -0.11R | -0.12R | 15 |
+| 10+ | C | 7631 | 26% | – | 0.51% | 14% | -0.18R | -0.088% | -10.5 | -0.17R | -0.21R (2294) | -0.15R | -0.22R | 12 |
+| 20+ | A | 3640 | 31% | 33% | 0.53% | 13% | -0.23R | -0.137% | -9.8 | -0.23R | -0.22R (1061) | -0.22R | -0.23R | 21 |
+| 20+ | B | 3526 | 62% | 64% | 0.87% | 8% | -0.11R | -0.089% | -8.5 | -0.10R | -0.14R (1038) | -0.11R | -0.12R | 20 |
+| 20+ | C | 3640 | 24% | – | 0.53% | 13% | -0.21R | -0.100% | -8.6 | -0.21R | -0.20R (1061) | -0.17R | -0.25R | 12 |
+| 30+ | A | 1555 | 32% | 33% | 0.55% | 13% | -0.20R | -0.136% | -5.5 | -0.24R | -0.08R (435) | -0.18R | -0.21R | 24 |
+| 30+ | B | 1512 | 61% | 62% | 0.92% | 8% | -0.10R | -0.083% | -4.6 | -0.10R | -0.08R (429) | -0.10R | -0.08R | 24 |
+| 30+ | C | 1555 | 25% | – | 0.55% | 13% | -0.19R | -0.090% | -6.7 | -0.21R | -0.13R (435) | -0.17R | -0.21R | 12 |
+| 40+ | A | 675 | 32% | 33% | 0.56% | 13% | -0.19R | -0.171% | -3.5 | -0.19R | -0.19R (190) | -0.12R | -0.28R | 25 |
+| 40+ | B | 656 | 57% | 61% | 0.94% | 7% | -0.14R | -0.138% | -4.2 | -0.13R | -0.16R (185) | -0.07R | -0.22R | 27 |
+| 40+ | C | 675 | 25% | – | 0.56% | 13% | -0.24R | -0.125% | -6.3 | -0.24R | -0.22R (190) | -0.17R | -0.33R | 12 |
+
+Exit C from random candles (same direction and stop distance): -0.20R.
+
+Exit C, 10+ quiet candles, sliced:
+
+| Slice | Trades | Avg R | In-sample | Out-of-sample |
+|---|---|---|---|---|
+| Tight box (narrowest third, in ATRs) | 2544 | -0.15R | -0.13R | -0.20R |
+| Middle third | 2543 | -0.20R | -0.19R | -0.22R |
+| Wide box (widest third) | 2544 | -0.20R | -0.19R | -0.22R |
+| Breakout candle body ≥ 1.5 ATR | 4248 | -0.16R | -0.16R | -0.15R |
+| Breakout candle body < 1 ATR | 1461 | -0.28R | -0.25R | -0.33R |
+| Close less than 25% of the box beyond its edge | 3192 | -0.25R | -0.24R | -0.27R |
+| Close more than 50% of the box beyond its edge | 1731 | -0.09R | -0.10R | -0.07R |
+
 ## BTC 15M (2020-01-01 → 2026-12-04)
 
 | Quiet candles | Exit | Trades | Win | Distances predict | Median risk | Fees as share of risk | Avg R | Avg % | t | In-sample R | Out-of-sample R (trades) | Longs R | Shorts R | Median candles held |
@@ -23,7 +125,7 @@ Keltner Channel EMA(20) ± 2 × ATR(10). Entry at the close of the first candle 
 | 40+ | B | 253 | 60% | 62% | 1.65% | 4% | -0.06R | -0.002% | -1.2 | -0.08R | -0.03R (78) | -0.13R | +0.03R | 31 |
 | 40+ | C | 256 | 29% | – | 0.99% | 7% | -0.15R | -0.160% | -2.2 | -0.22R | +0.01R (79) | -0.14R | -0.17R | 12 |
 
-Exit C from random candles (same direction and stop distance): -0.10R.
+Exit C from random candles (same direction and stop distance): -0.08R.
 
 Exit C, 10+ quiet candles, sliced:
 
@@ -57,7 +159,7 @@ Exit C, 10+ quiet candles, sliced:
 | 40+ | B | 90 | 63% | 63% | 3.54% | 2% | -0.04R | -0.085% | -0.4 | -0.08R | +0.06R (30) | -0.04R | -0.03R | 16 |
 | 40+ | C | 92 | 42% | – | 2.13% | 3% | +0.12R | +0.310% | +1.0 | +0.16R | +0.05R (31) | +0.27R | -0.06R | 17 |
 
-Exit C from random candles (same direction and stop distance): -0.04R.
+Exit C from random candles (same direction and stop distance): -0.01R.
 
 Exit C, 10+ quiet candles, sliced:
 
@@ -125,7 +227,7 @@ Exit C, 10+ quiet candles, sliced:
 | 40+ | B | 92 | 64% | 62% | 4.66% | 2% | +0.02R | +0.365% | +0.2 | +0.06R | -0.16R (20) | +0.01R | +0.03R | 17 |
 | 40+ | C | 100 | 37% | – | 2.86% | 2% | +0.20R | +1.026% | +1.5 | +0.29R | -0.09R (22) | +0.24R | +0.15R | 16 |
 
-Exit C from random candles (same direction and stop distance): +0.02R.
+Exit C from random candles (same direction and stop distance): +0.00R.
 
 Exit C, 10+ quiet candles, sliced:
 
